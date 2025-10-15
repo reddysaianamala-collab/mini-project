@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahasra Hospital — Appointment Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sahasra Hospital</h1>
+    <p>Madanapalle — Near NTR Circle</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#login">Login</a>
+      <a href="#register">Register</a>
+      <a href="#book">Book Appointment</a>
+      <a href="#doctors">Our Specialists</a>
+    </nav>
+  </header>
+
+  <section id="home" class="container">
+    <h2>Welcome to Sahasra Hospital</h2>
+    <p>Book appointments with our top specialists quickly and securely.</p>
+  </section>
+
+  <section id="login" class="container">
+    <h2>Patient Login</h2>
+    <form id="loginForm">
+      <label>Email:
+        <input type="email" id="loginEmail" required>
+      </label>
+      <label>Password:
+        <input type="password" id="loginPassword" required>
+      </label>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section id="register" class="container">
+    <h2>Patient Registration</h2>
+    <form id="registerForm">
+      <label>Full Name:
+        <input type="text" id="name" required>
+      </label>
+      <label>Email:
+        <input type="email" id="email" required>
+      </label>
+      <label>Password:
+        <input type="password" id="password" required>
+      </label>
+      <label>Age:
+        <input type="number" id="age" required>
+      </label>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <section id="book" class="container">
+    <h2>Book Appointment</h2>
+    <form id="bookForm">
+      <label>Mode of Appointment:
+        <select id="mode">
+          <option>In-Person</option>
+          <option>Teleconsultation</option>
+        </select>
+      </label>
+
+      <label>Age:
+        <input type="number" id="bAge" required>
+      </label>
+
+      <label>Sugar Rate (mg/dL):
+        <input type="number" id="sugar" step="0.1" required>
+      </label>
+
+      <label>BP Rate:
+        <input type="text" id="bp" placeholder="120/80" required>
+      </label>
+
+      <label>Specialist:
+        <select id="specialist">
+          <option>Dentist</option>
+          <option>Cardiologist</option>
+          <option>Therapist</option>
+          <option>Neurologist</option>
+          <option>Oncologist</option>
+          <option>Dermatologist</option>
+          <option>Psychiatrist</option>
+        </select>
+      </label>
+
+      <label>Date:
+        <input type="date" id="date" required>
+      </label>
+
+      <label>Time:
+        <input type="time" id="time" required>
+      </label>
+
+      <!-- 🟩 New Message Bar -->
+      <label>Message for Doctor (optional):
+        <textarea id="message" rows="4" placeholder="Write your message or symptoms here..."></textarea>
+      </label>
+
+      <button type="submit">Book Appointment</button>
+    </form>
+
+    <!-- Success message bar -->
+    <div id="successBar" class="success-bar" style="display:none;">
+      ✅ Appointment booked successfully! Thank you for choosing Sahasra Hospital.
+    </div>
+  </section>
+
+  <section id="doctors" class="container">
+    <h2>Our Specialists</h2>
+    <div class="doctors">
+      <div class="card">
+        <img src="images/dentist.jpg" alt="Dentist">
+        <h3>Dentist</h3>
+      </div>
+      <div class="card">
+        <img src="images/cardiologist.jpg" alt="Cardiologist">
+        <h3>Cardiologist</h3>
+      </div>
+      <div class="card">
+        <img src="images/therapist.jpg" alt="Therapist">
+        <h3>Therapist</h3>
+      </div>
+      <div class="card">
+        <img src="images/neurologist.jpg" alt="Neurologist">
+        <h3>Neurologist</h3>
+      </div>
+      <div class="card">
+        <img src="images/oncologist.jpg" alt="Oncologist">
+        <h3>Oncologist</h3>
+      </div>
+      <div class="card">
+        <img src="images/dermatologist.jpg" alt="Dermatologist">
+        <h3>Dermatologist</h3>
+      </div>
+      <div class="card">
+        <img src="images/psychiatrist.jpg" alt="Psychiatrist">
+        <h3>Psychiatrist</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sahasra Hospital — Madanapalle, Near NTR Circle</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
